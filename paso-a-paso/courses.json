@@ -1,14 +1,5 @@
 {
   "version": 2,
-  "updated": "2026-12-15T15:51:23.868Z",
-  "lecturers": [
-    {
-      "id": "lec-jmkjnw",
-      "name": {
-        "ar": "مطيع",
-        "en": "Muttei"
-      },
-      "courses": []
-    }
-  ]
+  "updated": "2026-12-15T15:52:52.862Z",
+  "lecturers": []
 }
