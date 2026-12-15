@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "updated": "2026-12-15T15:51:05.139Z",
+  "lecturers": [
+    {
+      "id": "lec-jmkjnw",
+      "name": {
+        "ar": "مطيع",
+        "en": "Muttei"
+      },
+      "courses": [
+        {
+          "id": "c-vggoa9",
+          "title": "A1",
+          "levels": [
+            "A1"
+          ],
+          "days": {
+            "ar": "السبت والاثنين والخميس",
+            "en": "Saturday, Monday and Thursday"
+          },
+          "dayKeys": [
+            "sat",
+            "mon",
+            "thu"
+          ],
+          "time": "12:00",
+          "status": "open"
+        }
+      ]
+    }
+  ]
+}
